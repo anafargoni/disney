@@ -1,0 +1,198 @@
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: grid;
+    max-width: 1300px;
+    width: 100%;
+    margin: auto;
+    grid-template-rows: auto auto auto auto auto auto auto auto;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+header {
+    grid-row: 1/2;
+    grid-column: 1/5;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+}
+
+.menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+.menu li {
+    white-space: nowrap;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu li:hover {
+    color: lightblue;
+}
+
+main {
+    grid-row: 2/3;
+    grid-column: 1/5;
+    display: flex;
+}
+
+main img {
+    display: block;
+    height: auto;
+    width: 100%;
+}
+
+section {
+    width: 100%;
+    margin: 40px 0;
+}
+
+h1, h2 {
+    padding: 20px 0;
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+.videos {
+    grid-column: 1/5;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.videos h2{
+    grid-column: 1/-1;
+}
+
+.capa {
+    position: relative;
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+figure:hover .capa img {
+    transform: scale(1.05);
+}
+
+.capa img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s;
+}
+
+.time {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background-color: rgba(0, 0, 0, 0.75);
+    color: #fff;
+    font-size: 0.75rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+
+figcaption {
+    margin-top: 5px;
+    font-size: 0.9rem;
+    color: #333;
+    text-align: center;
+    transition: color 0.3s;
+}
+
+.videos figure {
+    transition: transform 0.3s ease;
+}
+
+.videos figure:hover figcaption {
+    color: lightblue;
+}
+
+.tendencias {
+    grid-column: 1/5;
+    background-color: #0a0a2a;
+    color: white;
+    padding: 40px 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin: 40px 0;
+    box-sizing: border-box;
+}
+
+.tendencias h1 {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.tendencias figure {
+    position: relative;
+    margin: 0;
+    text-align: left;
+    background-color: #1a1a3d;
+    border-radius: 8px;
+    overflow: hidden;
+     transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tendencias figure:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.2);
+}
+
+.tendencias img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.tendencias figcaption {
+    padding: 15px;
+    text-align: center;
+}
+
+.tendencias h3 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.tendencias p {
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+footer {
+    grid-row: 7/8;
+    grid-column: 1/5;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+.rodape {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
